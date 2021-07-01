@@ -1,4 +1,4 @@
-# Design the domain of the application.
+# Design document for the assignment
 
 ## Proposed User Interface design
 
