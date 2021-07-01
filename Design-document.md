@@ -2,7 +2,7 @@
 
 ## Proposed User Interface design
 
-Image here
+![ui](images/ui.png)
 
 ## Current requirements include:
 
